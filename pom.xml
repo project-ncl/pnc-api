@@ -82,7 +82,7 @@
     <!-- Maven Plugins -->
     <version.spotless-maven-plugin>3.11.0</version.spotless-maven-plugin>
     <version.pnc-ide-config>1.1.0</version.pnc-ide-config>
-    <version.extra-enforcer-rules>1.12.1</version.extra-enforcer-rules>
+    <version.extra-enforcer-rules>1.13.0</version.extra-enforcer-rules>
     <version.transformer-maven-plugin>1.0.0</version.transformer-maven-plugin>
 
     <!-- Override enforcer requirements -->
