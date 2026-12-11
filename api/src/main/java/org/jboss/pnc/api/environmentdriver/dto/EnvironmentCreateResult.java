@@ -19,6 +19,7 @@
 package org.jboss.pnc.api.environmentdriver.dto;
 
 import java.net.URI;
+import java.util.List;
 
 import org.jboss.pnc.api.enums.ResultStatus;
 
@@ -42,6 +43,8 @@ public class EnvironmentCreateResult {
     private final String workingDirectory;
     private final String sshPassword;
     private final ResultStatus status;
+
+    private final List<BuilderTool> tools;
 
     public static EnvironmentCreateResult cancelled() {
         return EnvironmentCreateResult.builder().status(ResultStatus.CANCELLED).build();
