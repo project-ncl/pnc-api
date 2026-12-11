@@ -18,6 +18,8 @@
 
 package org.jboss.pnc.api.environmentdriver.dto;
 
+import java.util.Map;
+
 import org.jboss.pnc.api.dto.Request;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
@@ -57,5 +59,7 @@ public class EnvironmentCreateRequest {
     private final boolean sidecarEnabled;
 
     private final boolean sidecarArchiveEnabled;
+
+    private final Map<String, String> environmentAttributes;
 
 }
