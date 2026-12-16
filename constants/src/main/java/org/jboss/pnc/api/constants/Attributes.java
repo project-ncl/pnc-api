@@ -68,4 +68,10 @@ public class Attributes {
      */
     public static final String IMAGE_MANIFEST_URL = "IMAGE_MANIFEST_URL";
 
+    /**
+     * Attribute key for org.jboss.pnc.dto.Environment that says where the builder pod takes its tools from, one of
+     * {@link org.jboss.pnc.api.enums.ToolsSource}. When missing, the tools come from the image.
+     */
+    public static final String TOOLS_SOURCE = "TOOLS_SOURCE";
+
 }
